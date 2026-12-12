@@ -32,10 +32,3 @@ Instead of acting as the human copy-paste bridge between browser tabs, attendees
 2. Click **Add MCP Server (`+`)**.
 3. Add **Google Drive, Google Docs, Google Sheets, Google Slides, Gmail, Google Calendar, and Google Tasks**.
 4. Click **Authenticate** on each connector and complete the Google sign-in flow in your browser.
-
-## 💡 Facilitator Tips
-
-* **Highlight the "3-Minute Setup" Shift:** Emphasize to attendees that they no longer need GCP OAuth client secrets or local MCP server installations—clicking `+` and signing in unlocks full Workspace orchestration immediately.
-* **Human-in-the-Loop Safety:** All email prompts explicitly tell Antigravity to **create a draft (do not send)** so business audiences feel confident letting the agent prepare external communications without accidental sends.
-* **Watch the Tool Chain in Lab 4:** Point out how Antigravity creates the Google Drive folder first, captures the `folderId`, places the Doc, Sheet, and Slides deck *inside* that folder, checks tomorrow's Calendar for an open slot, and links all four assets in the final Gmail draft.
-* **Optional `claat` Export:** If rendering via Google Codelabs CLI (`claat`), run `claat export codelabs.md`.
